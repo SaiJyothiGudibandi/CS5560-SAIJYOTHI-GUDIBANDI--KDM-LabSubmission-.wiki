@@ -4,8 +4,8 @@ Student ID:7
 # CS5560 Knowledge Discovery Management
  LAB ASSIGNMENT #1A
 
-`**1.Create a Scala project **
-**In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.**
+`**1.Create a Scala project
+In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.**
 
 Screenshots for the task execution:
 
