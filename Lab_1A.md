@@ -39,4 +39,10 @@ Program execution and output:
 
 [[https://github.com/saijyothi9/KDM_LABS_SUMMER/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Python%20Execution.JPG]]
 
+3.Create GitHub Account. 
+  a.Create CS5560<your name>LabSubmission repository in remote GitHub. Clone it to local machine. 
+
+  b.In the repository push your projects (Scala and python) into Lab Submission1 folder
+  c.Write a brief report on your submission using Wiki Page 
+
 
