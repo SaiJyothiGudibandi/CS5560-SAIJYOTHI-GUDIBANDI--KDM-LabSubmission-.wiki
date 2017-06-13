@@ -60,4 +60,30 @@ b.In the repository push your projects (Scala and python) into Lab Submission1 f
  
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/WiKI.JPG]]
 
+**4.Create ZenHub Tool Account. **
+
+Screen shots for the task execution:
+
+a.Create a board, 3 iterations, at least 5 tasks and show the analytics graph. 
+b.Add some useful information about your project from analytics graph to Wiki Page.
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/ISSUE.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Board.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Issues.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/milestones.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Board1.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/BurnDown%20Chart1.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/BurnDown%20Chart2.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/BurnDown%20Chart3.JPG]]
+
+
+
+
 
