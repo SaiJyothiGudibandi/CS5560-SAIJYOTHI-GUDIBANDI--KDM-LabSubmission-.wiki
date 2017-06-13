@@ -46,7 +46,18 @@ Screenshots for task execution:
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/repository.JPG]]
 
-  b.In the repository push your projects (Scala and python) into Lab Submission1 folder
-  c.Write a brief report on your submission using Wiki Page 
+Clone to local machine:
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/CLONE_repository.JPG]]
+
+b.In the repository push your projects (Scala and python) into Lab Submission1 folder
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/folders.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Commit_Local%20to%20remote.JPG]]
+
+  c.Write a brief report on your submission using Wiki Page
+ 
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/WiKI.JPG]]
 
 
