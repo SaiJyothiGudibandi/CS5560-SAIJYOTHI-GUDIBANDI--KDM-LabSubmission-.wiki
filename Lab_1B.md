@@ -66,7 +66,8 @@ The little bear saw the fine fat trout in the rocky **brook**
 Co-reference resolution system:
 			--------------
 
-2.	Create a NLP project for the following tasks using Core NLP
+
+2.Create a NLP project for the following tasks using Core NLP
 
 Input: Choosen Dataset from the sheets
 
