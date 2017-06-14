@@ -14,11 +14,11 @@ Adding SBT:
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/SBT.JPG]]
 
 Creating Scala SBT Project:
-[[https://github.com/saijyothi9/KDM_LABS_SUMMER/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Project%20creation.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/Project%20creation.JPG]]
 
 Scala Project:
 
-[[https://github.com/saijyothi9/KDM_LABS_SUMMER/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Scala%20Project.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/Scala%20Project.JPG]]
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/scala1.JPG]]
 
