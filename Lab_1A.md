@@ -36,29 +36,30 @@ Python project creation in pycharm:
 Importing the package and using the packkage inthe program:
 
 In the circle program, here I used math package to get the pi value.
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/Project%20creation.JPG]]
 
-[[https://github.com/saijyothi9/KDM_LABS_SUMMER/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Python%20program%20creation.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/ScreenshotsPython%20program%20creation.JPG]]
 
 Program execution and output:
 
-[[https://github.com/saijyothi9/KDM_LABS_SUMMER/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Python%20Execution.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/Python%20Execution.JPG]]
 
 **3.Create GitHub Account.** 
   a.Create CS5560<your name>LabSubmission repository in remote GitHub. Clone it to local machine. 
 Screenshots for task execution:
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/GitHub%20Repository%20CReation.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/GitHub%20Repository%20CReation.JPG]]
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/repository.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/Screenshots/repository.JPG]]
 
 Clone to local machine:
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/CLONE_repository.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/CLONE_repository.JPG]]
 
 b.In the repository push your projects (Scala and python) into Lab Submission1 folder
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/folders.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/folders.JPG]]
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Commit_Local%20to%20remote.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/Commit_Local%20to%20remote.JPG]]
 
   c.Write a brief report on your submission using Wiki Page
  
