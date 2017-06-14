@@ -20,6 +20,10 @@ Scala Project:
 
 [[https://github.com/saijyothi9/KDM_LABS_SUMMER/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Scala%20Project.JPG]]
 
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/scala1.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/scala2.JPG]]
+
 **2.Create a Python project
 In Pyharm using Python. Add any library to Python Interpreter and use it in your project **
 
