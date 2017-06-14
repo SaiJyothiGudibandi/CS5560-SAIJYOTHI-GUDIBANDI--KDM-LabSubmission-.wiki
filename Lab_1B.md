@@ -4,45 +4,74 @@ Input:
 a.	The dog saw John in the park
 NLP Tasks:
 Part-of-speech (POS) tagger:
+
 The/DT
+
 dog/NN
+
 saw/VBD
+
 John/NNP
+
 in/IN
+
 the/DT
+
 park/NN
 
 Named entity recognizer (NER):
+
 The dog saw **John** in the park
+
 		    John Person
+
 Co-reference resolution system
                ------------
-b.	The little bear saw the fine fat trout in the rocky brook.
+b.The little bear saw the fine fat trout in the rocky brook.
+
 NLP Tasks:
+
 Part-of-speech (POS) tagger:
+
 				The/DT
+
 little/JJ
+
 bear/NN
+
 saw/VBD
+
 the/DT
+
 fine/JJ
+
 fat/JJ
+
 trout/NNS
+
 in/IN
+
 the/DT
+
 rocky/JJ
+
 brook/NN
 
 Named entity recognizer (NER):
+
 The little bear saw the fine fat trout in the rocky **brook**
+
 		         brook is Place
+
 Co-reference resolution system:
 			--------------
+
 2.	Create a NLP project for the following tasks using Core NLP
 
 Input: Choosen Dataset from the sheets
 
 NLP Tasks:
+
 a.	Part-of-speech (POS) tagger
 
 b.	Named entity recognizer (NER)
