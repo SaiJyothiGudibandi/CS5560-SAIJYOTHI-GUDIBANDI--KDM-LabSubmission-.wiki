@@ -11,7 +11,7 @@ Screenshots for the task execution:
 
 Adding SBT:
 
-[[https://github.com/saijyothi9/KDM_LABS_SUMMER/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/SBT.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Lab_1/1A/Documentation/Screenshots/SBT.JPG]]
 
 Creating Scala SBT Project:
 [[https://github.com/saijyothi9/KDM_LABS_SUMMER/blob/master/Lab_Assignments/Lab_1/1A/Screenshots/Project%20creation.JPG]]
