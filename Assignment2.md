@@ -31,7 +31,7 @@ MapReduce:
 
 **c.Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)**
 
-[[]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Assignment2/Documentation/Screenshots/FIG1.png]]
 
 **2.In Class QuestionWrite a simple spark program to read a dataset and group each word by the starting letter of its lemmatized word (in this exercise, we assume case-not-sensitive).a.Write a function Fin Java using CoreNLP to extract Lemmatized Words b.Call the function F from a SparkTransformationfunctionc.Use 1 (c) diagram to guide the rest of the task.**
 
@@ -53,9 +53,7 @@ _**Steps to execute the program:**_
 
 **Screenshots:**
 
-[[]]
-
-[[]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI-LabSubmission-/blob/master/Lab_Assignments/Assignment2/Documentation/Screenshots/fig2.png]]
 
 Here, In this program I used Union, Intersection and distinct. And I used spark actions like saveAsTextFile.
 
