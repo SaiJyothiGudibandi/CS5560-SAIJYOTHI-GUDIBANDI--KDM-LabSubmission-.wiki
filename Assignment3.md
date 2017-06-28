@@ -219,8 +219,23 @@ Ngram TF-IDF:
 
 **Compare the results from (a) , (b) and (c) **
 
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/TF-IDF_p.JPG]]
+
 [[]]
 
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/tf-idf_lemma_TEXT.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/NGRAM1.JPG]]
+
+W2V:
+
+[[]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/tf-idf_lemma.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/NGRAM_w2v.JPG]]
+
+Compare the results:
 
 
 **3.**
@@ -237,16 +252,26 @@ Here I used the outputs from the TFID and NGram programs to give the answers for
 
 TF-IDF:
 
-(country,7.616921613174828)
-(program,5.8888779583328805)
-(investment,5.8888779583328805)
-(million,5.077947742116552)
-(those,5.077947742116552)
-(I,5.077947742116552)
-(service,4.502583597212991)
-(financial,4.05629649458457)
-(and,3.6916533809966614)
-(interested,2.9444389791664403)
+(the,6.069605470070879)
+(list,4.795790545596741)
+(;,4.795790545596741)
+(case,4.795790545596741)
+(we,4.795790545596741)
+(attempt,4.795790545596741)
+(claim,4.795790545596741)
+(and,4.444813622772647)
+(politician,3.984860329380412)
+(people,3.984860329380412)
+(be,3.435396912909008)
+(of,3.435396912909008)
+(Cyprus,3.4094961844768505)
+(request,2.3978952727983707)
+(biggest,2.3978952727983707)
+(lead,2.3978952727983707)
+(investigator,2.3978952727983707)
+(himself,2.3978952727983707)
+(anti-trust,2.3978952727983707)
+(accord,2.3978952727983707)
 
 NGRAM:
 n-gram is a contiguous sequence of n items from a given sequence of text. The analyzed process can help in answering question with the available sequence.
