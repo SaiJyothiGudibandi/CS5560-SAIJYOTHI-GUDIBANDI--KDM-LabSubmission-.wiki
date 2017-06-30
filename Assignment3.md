@@ -204,11 +204,10 @@ Ngram TF-IDF:
 
 **Map-Reduce Diagram for the TF-IDF and W2V**
 
-[[]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/2.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/1.JPG]]
 
-[[]]
 
 **2.	In Class Question**
 **Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words**
@@ -218,6 +217,9 @@ Ngram TF-IDF:
 **c.	Try with NGrams**
 
 **Compare the results from (a) , (b) and (c) **
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/3.JPG]]
+
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/TF-IDF_p.JPG]]
 
