@@ -223,7 +223,7 @@ Ngram TF-IDF:
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/TF-IDF_p.JPG]]
 
-[[]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/tf-idf.JPG]]
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/tf-idf_lemma_TEXT.JPG]]
 
@@ -231,7 +231,7 @@ Ngram TF-IDF:
 
 W2V:
 
-[[]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/tf-idf.JPG]]
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment3/Documentation/Screenshots/tf-idf_lemma.JPG]]
 
