@@ -21,6 +21,8 @@
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/WordNet1.JPG]]
 
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/WordNet2.JPG]]
+
 **d.Group the Data into LDA in below given pipeline and compare results**
 i.	Data=>LDA
 ii.	Data=> NLP =>LDA
