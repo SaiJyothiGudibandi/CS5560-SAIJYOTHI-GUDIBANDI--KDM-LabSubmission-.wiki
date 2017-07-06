@@ -15,8 +15,8 @@
 
 **b. Extract Semantic Meaning using ConceptNet**
 
-[[]]
-[[]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/conceptnet1.JPG]]
+
 **c.Extract Synonyms using WordNet**
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/WordNet1.JPG]]
@@ -25,8 +25,21 @@
 
 **d.Group the Data into LDA in below given pipeline and compare results**
 i.	Data=>LDA
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/1.JPG]]
+
 ii.	Data=> NLP =>LDA
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/2.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/3.JPG]]
+
 iii.	Data=>NLP=>StopWord=>LDA
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/4.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/5.JPG]]
+
 iv.	Data=>NLP=>StopWord=>TFIDF=>LDA
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/LDA1.JPG]]
