@@ -64,66 +64,59 @@ Open Information Extraction is used for extracting the RDD tripletes i.e., subje
 
 Example Q&A:
 
-Barack Obama was born in Hawaii would create a triple (Barack Obama; was born in; Hawaii), corresponding to the open domain relation was-born-in(Barack-Obama, Hawaii). So here for the question "Where is obama born?" would help us in fetching the answer as Hawaii.
-
-[[]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa123.jpg]]
 
 ConceptNet is a multilingual knowledge base, representing words and phrases that people use and the common-sense relationships between them.
 
 Example Q&A:
 
-There has been a massive explosion at the Fukushima-Daiichi nuclear power plant explosion -> massive at-> Fukushima-Daiichi
-
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa11.jpg]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa124.jpg]]
 
 WordNet groups English words into sets of synonyms called synsets, provides short definitions and usage examples, and records a number of relations among these synonym sets or their members.
 
 Example Q&A:
 
-WorNet output for "electric" Answer is: electrical exciting galvanic galvanising galvanizing tense
-
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa12.jpg]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa125.jpg]]
 
 LDA - latent Dirichlet allocation (LDA) is a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar.
 
 Example Q&A:
 
-TOPIC 0
+Scott	0.09308672806849265
+mush	0.08156979416975373
+convenient	0.06304103613056626
+unobservable	0.0603934588253836
+character	0.05672419087089883
+attribute	0.05658209200072547
+halt	0.055334422804853116
+enough	0.054015818534745325
+agree	0.04725924946905684
+ripem attacks	0.04637032977131893
+write	0.0455778769284259
+rather	0.04551047513948543
+reduce	0.037163567412329394
+ 	0.03599608053147213
+NeXT	0.026160386138710662
+product	0.02457809067626964
+outside	0.014592546193692072
+thus	0.014592546193692072
+avoid	0.014285962241363716
+get	0.01413052691120035
+companion	0.01405388425368111
+reply	0.013599471545891143
+underground	0.012923059673252133
+two	0.005737810092405169
+     mar               intacc uucp 	0.005194623803981384
+find	0.00409383310466206
+code	0.002362926367674692
+Macintosh	0.001997177946331204
+interested	0.0019505351196512667
+file	0.0017695673927913185
+et teal csn org	0.0016064969590006348
+Curvature	0.0011410401539533063
+month	9.333813297246898E-4
+forget	7.407314062254925E-4
+load	7.199314505168999E-4
+future	6.730214840193036E-4
 
-set	0.11086896566661616
 
-magnitude	0.098123686045589
-
-powerful	0.09634858953564641
-
-read	0.08614526815775948
-
-onto	0.06577181733438002
-
-sensor	0.059769844260310526
-
-little	0.04318098145284399
-
-suggest	0.041819554685987394
-
-shut down	0.040584326965588835
-
-Tokyo	0.04024938035951534
-
-country	0.039177808638276225
-
-resident	0.02666834078776393
-
-revise	0.026296621112389038
-
-meltdown	0.024323427701604308
-
-damaging	0.02195733434635403
-
-amount	0.021644213649998623
-
-trigger	0.02113170492854539
-
-live	0.020513145973900544
-
-[[]]
