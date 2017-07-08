@@ -64,19 +64,20 @@ Open Information Extraction is used for extracting the RDD tripletes i.e., subje
 
 Example Q&A:
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa123.jpg]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa123.JPG]]
 
 ConceptNet is a multilingual knowledge base, representing words and phrases that people use and the common-sense relationships between them.
 
 Example Q&A:
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa124.JPG]]
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa124.jpg]]
 
 WordNet groups English words into sets of synonyms called synsets, provides short definitions and usage examples, and records a number of relations among these synonym sets or their members.
 
 Example Q&A:
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/Qa125.jpg]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment4/Documentation/Screenshots/ICE4/qa125.JPG]]
+
 
 LDA - latent Dirichlet allocation (LDA) is a generative statistical model that allows sets of observations to be explained by unobserved groups that explain why some parts of the data are similar.
 
