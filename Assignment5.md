@@ -43,8 +43,6 @@ Yahoo Data Set:
 
 Question ANswer System:
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment5/Documentation/new/2.2.JPG]]
-
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment5/Documentation/new/2.3.JPG]]
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment5/Documentation/new/2.4.JPG]]
