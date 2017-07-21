@@ -79,6 +79,8 @@ ii.Create a sample triplet set from your data based on the object and data prope
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/30.png]]
 
+3. Create a sample triplet set from your data based on the object and data properties in your ontology and populate it
+
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/31.JPG]]
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/32.png]]
@@ -90,10 +92,6 @@ ii.Create a sample triplet set from your data based on the object and data prope
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/35.png]]
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/36.png]]
-
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/37.png]]
-
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/38.png]]
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/39.JPG]]
 
