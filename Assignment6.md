@@ -63,7 +63,19 @@ v.Perform SPARQL queries based on your new object properties.
 
 ii.Create a sample triplet set from your data based on the object and data properties in your ontology and populate it: Created different triplets from the dataset with different object and data properties and populated the ontology graph.
 
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/22.JPG]]
 
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/22.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/22.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/22.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/22.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/22.JPG]]
+
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment6/Documentation/new/22.JPG]]
 
 
 
