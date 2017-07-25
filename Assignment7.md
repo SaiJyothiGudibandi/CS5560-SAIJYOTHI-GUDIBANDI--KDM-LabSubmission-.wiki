@@ -27,17 +27,17 @@ Take Home Question:
 ## i.Design your own ontology (classes, hierarchy, object and data properties) based on two datasets from the following datasets
 **a.Your own data**
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment7/Documentation/4.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment7/Documentation/5.JPG]]
 
 **b.Stanford data https://rajpurkar.github.io/SQuAD-explorer/**
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment7/Documentation/5.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment7/Documentation/6.JPG]]
 
 **c.Yahoo! Answer data (The training datacontains 2,698 questions, already labeled with one of the following 7 categories. The test datacontains 1,874 questions that are unlabeled). **
 
 ## Automatically create a set of individuals and triplets from your dataset based on classes and properties in your ontology: created a set of individuals and triplets from your dataset based on classes
 
-[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment7/Documentation/6.JPG]]
+[[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment7/Documentation/7.JPG]]
 ## Formulate at least 10 valid and informative queries, implement them using DL queries, and execute them by mapping questions to DL queries. Report the results:
 
 [[https://github.com/saijyothi9/CS5560-SAIJYOTHI-GUDIBANDI--KDM-LabSubmission-/blob/master/Lab_Assignments/Assignment7/Documentation/8.JPG]]
